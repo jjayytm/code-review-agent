@@ -1,0 +1,24 @@
+# ============================================================
+# requirements.txt — Pinned dependencies for Code Review Agent
+# ============================================================
+# Install with: pip install -r requirements.txt
+
+# Core agent orchestration
+langgraph==0.2.73
+langchain-core==0.3.51
+
+# MCP server & client SDK
+mcp>=1.7
+
+# MCP ↔ LangChain bridge (listed as required by the assignment)
+langchain-mcp-adapters==0.1.0
+
+# LLM providers (install whichever matches your LLM_PROVIDER setting)
+anthropic==0.49.0
+openai==1.75.0
+
+# Python linter (used via subprocess in lint_node)
+ruff==0.11.4
+
+# Environment variable loading
+python-dotenv==1.1.0
